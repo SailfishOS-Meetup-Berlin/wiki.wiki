@@ -4,6 +4,14 @@ The [SailfishOS-Meetup-Berlin repositories](https://github.com/SailfishOS-Meetup
 
 #SailfishOS related pages and information sources
 
+# General
+
 | Linked Name of Information Source | Description and Details |
 | --------------------------------- | ----------------------- |
 | [Sailfishmods](http://sailfishmods.de/) | Blog (in German language only) containing Jolla and SailfishOS News |
+
+# Jolla Tablet
+
+| Linked Name of Information Source | Description and Details |
+| --------------------------------- | ----------------------- |
+| [Tablet Apps](https://gist.github.com/jgibbon/90ea187af7633474a1bea93370a5981a) | List of apps compiled for the intel tablet architecture |
